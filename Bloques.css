@@ -1,0 +1,8 @@
+h1{
+    background-color: violet;
+    display: inline-block;
+}
+a{
+    background-color: blueviolet;
+    display: block;
+}

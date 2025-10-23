@@ -1,0 +1,10 @@
+button{
+    background: #A9A9A9;
+    color: aliceblue;
+}
+button:hover{
+    background: 	#778899;
+}
+button:active{
+    background: 	#2F4F4F;
+}

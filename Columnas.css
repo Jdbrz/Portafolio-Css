@@ -1,0 +1,14 @@
+nav{
+    background-color: 	#00FFFF;
+    padding: 20px;
+}
+.Columna{
+    background: #FF0000;
+    color: aliceblue;
+    padding: 20px;
+    width: 25%;
+    margin: 10pxsd;
+}
+.Padre{
+    display: flex;
+}
